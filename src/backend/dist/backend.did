@@ -1,0 +1,18 @@
+type Product = 
+ record {
+   category: Category;
+   description: opt text;
+   id: nat;
+   name: text;
+   priceRupees: nat;
+ };
+type Category = 
+ variant {
+   Household;
+   Spices;
+   Staples;
+ };
+service : {
+  getAllProducts: () -> (vec Product) query;
+  getProductsByCategory: (category: Category) -> (vec Product) query;
+}

@@ -1,0 +1,21 @@
+{
+  "overview": "VV Mart is a general store website based in Sembakkam, showcasing products like Turmeric Powder and Ginger Powder alongside a variety of household and grocery items. Customers can browse products by category, view prices, and find shop contact details.",
+  "features": [
+    "Hero banner with VV Mart branding and tagline",
+    "Product catalog with real and sample items organized by category",
+    "Turmeric Powder 1kg and Ginger Powder 1kg at ₹100 each",
+    "Mobile-responsive layout with hamburger navigation",
+    "Shop info footer with Sembakkam location and contact details"
+  ],
+  "category": "ecommerce",
+  "tags": [
+    "shop",
+    "general-store",
+    "products",
+    "india",
+    "spices",
+    "groceries",
+    "mobile-friendly"
+  ],
+  "last_updated": "2026-04-09T17:04:31.515Z"
+}
